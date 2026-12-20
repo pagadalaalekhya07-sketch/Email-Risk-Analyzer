@@ -1,0 +1,6 @@
+From: City Library <newsletter@citylibrary.example>
+To: recipient@example.net
+Subject: Monthly library newsletter
+Authentication-Results: mx.example; spf=pass; dkim=pass; dmarc=pass
+
+This month's reading list is available on our library website. No action is required. Thank you for being a member.

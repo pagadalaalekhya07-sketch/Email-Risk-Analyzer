@@ -1,0 +1,6 @@
+From: Microsoft 365 Team <admin@microsoft-helpdesk.example>
+To: recipient@example.net
+Subject: URGENT: Password expires today
+Authentication-Results: mx.example; spf=softfail; dkim=none; dmarc=fail
+
+Act now to avoid termination. Confirm your password and one-time code at https://microsoft-login-secure.example/session

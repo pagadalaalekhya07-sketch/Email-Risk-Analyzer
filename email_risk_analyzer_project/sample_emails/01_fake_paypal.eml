@@ -1,0 +1,8 @@
+From: PayPal Security <security@paypal-account-review.example>
+To: recipient@example.net
+Subject: Security alert: verify your PayPal account immediately
+Reply-To: reply@secure-check.example
+Return-Path: <bounce@paypal-account-review.example>
+Authentication-Results: mx.example; spf=fail; dkim=fail; dmarc=fail
+
+We detected unusual activity. Your account will be suspended within 24 hours. Verify your account immediately: http://paypal-account-review.example/verify

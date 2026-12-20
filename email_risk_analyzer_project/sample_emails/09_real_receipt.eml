@@ -1,0 +1,6 @@
+From: Shop Example <receipts@shop.example>
+To: recipient@example.net
+Subject: Receipt for your recent purchase
+Authentication-Results: mx.example; spf=pass; dkim=pass; dmarc=pass
+
+Thank you for your purchase. Your receipt is available in your account dashboard. Contact customer support if you have questions.

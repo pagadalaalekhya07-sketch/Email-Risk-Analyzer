@@ -1,0 +1,6 @@
+From: Community Group <events@community.example>
+To: recipient@example.net
+Subject: Reminder: community clean-up on Saturday
+Authentication-Results: mx.example; spf=pass; dkim=pass; dmarc=pass
+
+A friendly reminder that the community clean-up starts Saturday morning. Bring water and comfortable shoes. We hope to see you there!

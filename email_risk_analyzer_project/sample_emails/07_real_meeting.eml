@@ -1,0 +1,7 @@
+From: Ravi Kumar <ravi.kumar@northwind.example>
+To: recipient@example.net
+Subject: Project meeting agenda
+Authentication-Results: mx.example; spf=pass; dkim=pass; dmarc=pass
+
+Hello team,
+The agenda for tomorrow's project meeting is attached in our internal workspace. Please review the milestones before the meeting. Thanks.

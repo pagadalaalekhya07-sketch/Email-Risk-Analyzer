@@ -1,0 +1,8 @@
+From: Accounts Payable <billing@vendor-payments.example>
+To: recipient@example.net
+Subject: Updated bank details for outstanding invoice
+Reply-To: newbank@fast-mail.example
+Return-Path: <notify@bulk-mail.example>
+Authentication-Results: mx.example; spf=pass; dkim=fail; dmarc=fail
+
+Please process the overdue invoice today. Our bank account has changed; wire transfer the payment to the new account. Reply immediately for the details.

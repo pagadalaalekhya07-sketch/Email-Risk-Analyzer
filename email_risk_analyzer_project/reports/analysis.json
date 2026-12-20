@@ -1,0 +1,315 @@
+[
+  {
+    "file": "01_fake_paypal.eml",
+    "subject": "Security alert: verify your PayPal account immediately",
+    "sender": "PayPal Security <security@paypal-account-review.example>",
+    "reply_to": "reply@secure-check.example",
+    "risk_score": 98,
+    "verdict": "HIGH RISK",
+    "findings": [
+      {
+        "severity": "high",
+        "points": 22,
+        "message": "Reply-To domain (secure-check.example) differs from From domain (paypal-account-review.example)."
+      },
+      {
+        "severity": "high",
+        "points": 14,
+        "message": "SPF authentication reports fail."
+      },
+      {
+        "severity": "high",
+        "points": 14,
+        "message": "DKIM authentication reports fail."
+      },
+      {
+        "severity": "high",
+        "points": 18,
+        "message": "DMARC authentication reports fail."
+      },
+      {
+        "severity": "high",
+        "points": 18,
+        "message": "Link domain contains 'paypal' but is not an official paypal domain: paypal-account-review.example."
+      },
+      {
+        "severity": "medium",
+        "points": 12,
+        "message": "Pressure/urgency language: immediately, verify your account, within 24 hours."
+      }
+    ],
+    "urls": [
+      "http://paypal-account-review.example/verify"
+    ],
+    "authentication": {
+      "spf": "fail",
+      "dkim": "fail",
+      "dmarc": "fail"
+    }
+  },
+  {
+    "file": "02_fake_microsoft.eml",
+    "subject": "URGENT: Password expires today",
+    "sender": "Microsoft 365 Team <admin@microsoft-helpdesk.example>",
+    "reply_to": "",
+    "risk_score": 81,
+    "verdict": "HIGH RISK",
+    "findings": [
+      {
+        "severity": "high",
+        "points": 14,
+        "message": "SPF authentication reports softfail."
+      },
+      {
+        "severity": "high",
+        "points": 18,
+        "message": "DMARC authentication reports fail."
+      },
+      {
+        "severity": "high",
+        "points": 18,
+        "message": "Link domain contains 'microsoft' but is not an official microsoft domain: microsoft-login-secure.example."
+      },
+      {
+        "severity": "medium",
+        "points": 15,
+        "message": "Pressure/urgency language: act now, avoid termination, password expires, urgent."
+      },
+      {
+        "severity": "high",
+        "points": 16,
+        "message": "Message appears to request credentials, codes, or sensitive financial/personal data."
+      }
+    ],
+    "urls": [
+      "https://microsoft-login-secure.example/session"
+    ],
+    "authentication": {
+      "spf": "softfail",
+      "dkim": "none",
+      "dmarc": "fail"
+    }
+  },
+  {
+    "file": "03_fake_invoice.eml",
+    "subject": "Updated bank details for outstanding invoice",
+    "sender": "Accounts Payable <billing@vendor-payments.example>",
+    "reply_to": "newbank@fast-mail.example",
+    "risk_score": 100,
+    "verdict": "HIGH RISK",
+    "findings": [
+      {
+        "severity": "high",
+        "points": 22,
+        "message": "Reply-To domain (fast-mail.example) differs from From domain (vendor-payments.example)."
+      },
+      {
+        "severity": "medium",
+        "points": 12,
+        "message": "Return-Path domain (bulk-mail.example) differs from From domain (vendor-payments.example)."
+      },
+      {
+        "severity": "high",
+        "points": 14,
+        "message": "DKIM authentication reports fail."
+      },
+      {
+        "severity": "high",
+        "points": 18,
+        "message": "DMARC authentication reports fail."
+      },
+      {
+        "severity": "info",
+        "points": 0,
+        "message": "At least one email authentication check reports pass."
+      },
+      {
+        "severity": "medium",
+        "points": 9,
+        "message": "Pressure/urgency language: immediately, wire transfer."
+      },
+      {
+        "severity": "high",
+        "points": 16,
+        "message": "Message appears to request credentials, codes, or sensitive financial/personal data."
+      },
+      {
+        "severity": "medium",
+        "points": 12,
+        "message": "Payment or account-change language may indicate business email compromise."
+      }
+    ],
+    "urls": [],
+    "authentication": {
+      "spf": "pass",
+      "dkim": "fail",
+      "dmarc": "fail"
+    }
+  },
+  {
+    "file": "04_fake_giftcard.eml",
+    "subject": "Confidential \u2014 gift cards needed now",
+    "sender": "Director <director.office@company-urgent.example>",
+    "reply_to": "",
+    "risk_score": 12,
+    "verdict": "LOWER RISK",
+    "findings": [
+      {
+        "severity": "medium",
+        "points": 12,
+        "message": "Pressure/urgency language: gift card, immediately, within 24 hours."
+      }
+    ],
+    "urls": [],
+    "authentication": {
+      "spf": "not stated",
+      "dkim": "not stated",
+      "dmarc": "not stated"
+    }
+  },
+  {
+    "file": "05_fake_shortlink.eml",
+    "subject": "Final warning: account suspended",
+    "sender": "Account Support <support@notice-center.example>",
+    "reply_to": "",
+    "risk_score": 27,
+    "verdict": "SUSPICIOUS",
+    "findings": [
+      {
+        "severity": "medium",
+        "points": 12,
+        "message": "URL shortener used: bit.ly. Destination is obscured."
+      },
+      {
+        "severity": "medium",
+        "points": 15,
+        "message": "Pressure/urgency language: account suspended, act now, final warning, verify your account."
+      }
+    ],
+    "urls": [
+      "https://bit.ly/3xExample"
+    ],
+    "authentication": {
+      "spf": "not stated",
+      "dkim": "not stated",
+      "dmarc": "not stated"
+    }
+  },
+  {
+    "file": "06_fake_ip.eml",
+    "subject": "Your package is waiting",
+    "sender": "Delivery Desk <tracking@parcel-notice.example>",
+    "reply_to": "",
+    "risk_score": 42,
+    "verdict": "SUSPICIOUS",
+    "findings": [
+      {
+        "severity": "high",
+        "points": 20,
+        "message": "Link uses a raw IP address (192.0.2.44) instead of a domain."
+      },
+      {
+        "severity": "medium",
+        "points": 6,
+        "message": "Pressure/urgency language: immediately."
+      },
+      {
+        "severity": "high",
+        "points": 16,
+        "message": "Message appears to request credentials, codes, or sensitive financial/personal data."
+      }
+    ],
+    "urls": [
+      "http://192.0.2.44/parcel"
+    ],
+    "authentication": {
+      "spf": "not stated",
+      "dkim": "not stated",
+      "dmarc": "not stated"
+    }
+  },
+  {
+    "file": "07_real_meeting.eml",
+    "subject": "Project meeting agenda",
+    "sender": "Ravi Kumar <ravi.kumar@northwind.example>",
+    "reply_to": "",
+    "risk_score": 0,
+    "verdict": "LOWER RISK",
+    "findings": [
+      {
+        "severity": "info",
+        "points": 0,
+        "message": "At least one email authentication check reports pass."
+      }
+    ],
+    "urls": [],
+    "authentication": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass"
+    }
+  },
+  {
+    "file": "08_real_newsletter.eml",
+    "subject": "Monthly library newsletter",
+    "sender": "City Library <newsletter@citylibrary.example>",
+    "reply_to": "",
+    "risk_score": 0,
+    "verdict": "LOWER RISK",
+    "findings": [
+      {
+        "severity": "info",
+        "points": 0,
+        "message": "At least one email authentication check reports pass."
+      }
+    ],
+    "urls": [],
+    "authentication": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass"
+    }
+  },
+  {
+    "file": "09_real_receipt.eml",
+    "subject": "Receipt for your recent purchase",
+    "sender": "Shop Example <receipts@shop.example>",
+    "reply_to": "",
+    "risk_score": 0,
+    "verdict": "LOWER RISK",
+    "findings": [
+      {
+        "severity": "info",
+        "points": 0,
+        "message": "At least one email authentication check reports pass."
+      }
+    ],
+    "urls": [],
+    "authentication": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass"
+    }
+  },
+  {
+    "file": "10_real_event.eml",
+    "subject": "Reminder: community clean-up on Saturday",
+    "sender": "Community Group <events@community.example>",
+    "reply_to": "",
+    "risk_score": 0,
+    "verdict": "LOWER RISK",
+    "findings": [
+      {
+        "severity": "info",
+        "points": 0,
+        "message": "At least one email authentication check reports pass."
+      }
+    ],
+    "urls": [],
+    "authentication": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass"
+    }
+  }
+]

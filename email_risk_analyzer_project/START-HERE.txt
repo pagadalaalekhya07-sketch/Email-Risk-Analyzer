@@ -1,0 +1,15 @@
+EMAIL RISK ANALYZER — START HERE
+
+1. Open README.md.
+2. Install dependencies: python -m pip install -r requirements.txt
+3. Run: python email_analyzer.py sample_emails --out reports
+4. Open reports/phishing_analysis_report.pdf.
+5. Run tests: python -m unittest discover -s tests -v
+
+Submission contents:
+- email_analyzer.py (completed Python analyzer)
+- reports/phishing_analysis_report.pdf (phishing analysis audit report)
+- sample_emails/ (10 synthetic training emails)
+- GUIDE.md, README.md, tests/, CSV and JSON results
+
+All messages and domains in sample_emails are fictional examples for training.
